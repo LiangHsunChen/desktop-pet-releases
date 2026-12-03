@@ -13,7 +13,7 @@
 |---|---|
 | macOS（Apple 晶片，M1 之後的 Mac） | [DesktopPet-macOS.dmg](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-macOS.dmg) |
 | Windows 10 / 11 | [DesktopPet-Windows.exe](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Windows.exe) |
-| Linux（64 位元） | [DesktopPet-Linux-x86_64.AppImage](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.AppImage)（打不開時改用 [.tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.tar.gz)） |
+| Linux（64 位元） | [DesktopPet-Linux-x86_64-AppImage.tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64-AppImage.tar.gz)（打不開時改用[資料夾版 .tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.tar.gz)） |
 
 所有版本都在 [Releases](https://github.com/LiangHsunChen/desktop-pet-releases/releases)。
 
@@ -21,13 +21,13 @@
 
 - **macOS**：打開 dmg，把 DesktopPet 拖到「應用程式」。第一次打開被擋住時，到「系統設定 → 隱私權與安全性」，往下找到 DesktopPet，按「強制打開」。
 - **Windows**：出現「Windows 已保護您的電腦」時，按「其他資訊 → 仍要執行」。
-- **Linux**：在 AppImage 上按右鍵 → 內容 → 允許執行，再雙擊打開。
+- **Linux**：雙擊下載的壓縮檔解壓縮，再雙擊 DesktopPet.AppImage。如果下載的是單獨的 `.AppImage`，要先按右鍵 → 內容 → 允許執行（或在終端機輸入 `chmod +x` 和檔名）。
 
 ### 怎麼用
 
 - **拖曳**：把寵物拎到別的地方。
 - **點一下**：牠會有反應。
-- **右鍵**：選單（暫停、大小、讓牠做某個動作、換寵物、不擋滑鼠、語言、結束）。
+- **右鍵**：選單（暫停、大小、讓牠做某個動作、固定動作、換動作頻率、換寵物、不擋滑鼠、語言、結束）。
 - **語言**：介面有繁體中文和 English，預設跟著電腦的語言，可以在右鍵選單「語言 / Language」切換。
 - 程式打開後會自動在「下載」資料夾找寵物檔（`.pet`）；也可以把寵物檔拖到桌面上的寵物身上。
 
@@ -42,7 +42,7 @@ Want your own pet? Make a pet file step by step on the **[Desktop Pet website](h
 |---|---|
 | macOS (Apple silicon, M1 or newer) | [DesktopPet-macOS.dmg](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-macOS.dmg) |
 | Windows 10 / 11 | [DesktopPet-Windows.exe](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Windows.exe) |
-| Linux (64-bit) | [DesktopPet-Linux-x86_64.AppImage](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.AppImage) (use the [.tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.tar.gz) if it won't open) |
+| Linux (64-bit) | [DesktopPet-Linux-x86_64-AppImage.tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64-AppImage.tar.gz) (use the [folder .tar.gz](https://github.com/LiangHsunChen/desktop-pet-releases/releases/latest/download/DesktopPet-Linux-x86_64.tar.gz) if it won't open) |
 
 Every version is under [Releases](https://github.com/LiangHsunChen/desktop-pet-releases/releases).
 
@@ -50,13 +50,13 @@ Every version is under [Releases](https://github.com/LiangHsunChen/desktop-pet-r
 
 - **macOS**: open the dmg and drag DesktopPet into Applications. If it's blocked the first time, go to System Settings → Privacy & Security, scroll down to DesktopPet and click "Open Anyway".
 - **Windows**: if "Windows protected your PC" appears, click "More info → Run anyway".
-- **Linux**: right-click the AppImage → Properties → allow executing it as a program, then double-click it.
+- **Linux**: double-click the downloaded file to extract it, then double-click DesktopPet.AppImage. If you downloaded the plain `.AppImage`, first right-click it → Properties → allow executing it as a program (or run `chmod +x` on it in a terminal).
 
 ### How to use it
 
 - **Drag** the pet to pick it up and move it.
 - **Click** it to see how it reacts.
-- **Right-click** for the menu: pause, size, make it do something, switch pet, click-through, language, quit.
+- **Right-click** for the menu: pause, size, make it do something, keep doing, how often it changes, switch pet, click-through, language, quit.
 - **Language**: the app is in English and Traditional Chinese. It follows your computer's language, and you can switch under 語言 / Language in the right-click menu.
 - When it starts, it looks for pet files (`.pet`) in your Downloads folder. You can also drop a pet file onto the pet on your desktop.
 
