@@ -28,6 +28,7 @@
 - **拖曳**：把寵物拎到別的地方。
 - **點一下**：牠會有反應。
 - **右鍵**：選單（暫停、大小、讓牠做某個動作、固定動作、換動作頻率、換寵物、不擋滑鼠、語言、結束）。
+- **好幾隻**：右鍵選單的「換寵物 → 再放一隻」可以同時放最多 3 隻。每隻有自己的大小和動作，不要的可以「收起這隻」；暫停、隱藏和不擋滑鼠是全部一起的。
 - **語言**：介面有繁體中文和 English，預設跟著電腦的語言，可以在右鍵選單「語言 / Language」切換。
 - 程式打開後會自動在「下載」資料夾找寵物檔（`.pet`）；也可以把寵物檔拖到桌面上的寵物身上。
 
@@ -57,6 +58,7 @@ Every version is under [Releases](https://github.com/LiangHsunChen/desktop-pet-r
 - **Drag** the pet to pick it up and move it.
 - **Click** it to see how it reacts.
 - **Right-click** for the menu: pause, size, make it do something, keep doing, how often it changes, switch pet, click-through, language, quit.
+- **More than one**: "Switch pet → Add another pet" in the right-click menu puts up to 3 pets on the desktop. Each has its own size and actions, "Put this one away" removes one; pause, hide and click-through apply to all of them.
 - **Language**: the app is in English and Traditional Chinese. It follows your computer's language, and you can switch under 語言 / Language in the right-click menu.
 - When it starts, it looks for pet files (`.pet`) in your Downloads folder. You can also drop a pet file onto the pet on your desktop.
 
